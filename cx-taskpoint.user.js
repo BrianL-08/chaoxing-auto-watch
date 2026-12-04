@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         超星全自动挂机刷课（任务点一到手立刻跳）
-// @namespace    https://workbuddy.local/cx
+// @name         超星全自动挂机刷课
+// @namespace    https://github.com/BrianL-08/chaoxing-auto-watch
 // @version      3.6.0
 // @description  跨帧直取视频 / 解除失焦暂停 / 自动续播 / 任务点一完成立即跳下一节（不等播完）/ 撞到测验页自动跳过继续刷视频 / 目录优先跳转 + 回执校验 / 拦截继续学习弹窗 / 卡死自愈。
-// @author       WorkBuddy
+// @author       BrianL-08
 // @match        *://*.chaoxing.com/*
 // @match        *://chaoxing.com/*
 // @match        *://*.chaoxing.cn/*
